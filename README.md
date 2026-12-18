@@ -21,6 +21,8 @@ dotnet run --project WindowsForms
 
 La ventana incluye una pestaña para insertar, buscar y eliminar nodos con el árbol dibujado, y otra para seleccionar ciudades, calcular rutas y ver la traza de Dijkstra. Requiere el SDK de .NET 8 y Windows Desktop Runtime 8.
 
+En Visual Studio, abre `VentanaPrincipal.cs` con la opción **Ver diseñador**. Los controles están definidos en `VentanaPrincipal.Designer.cs` y los eventos en `VentanaPrincipal.cs`.
+
 ### Consola
 
 Se requiere el SDK de .NET 8 o compatible. Desde la carpeta `Solucion`:

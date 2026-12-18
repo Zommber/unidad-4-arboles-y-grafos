@@ -2,7 +2,7 @@ using System.Drawing.Drawing2D;
 
 namespace Unidad4Windows;
 
-internal abstract class PanelDibujo : Panel
+public abstract class PanelDibujo : Panel
 {
     protected PanelDibujo()
     {
@@ -27,7 +27,7 @@ internal abstract class PanelDibujo : Panel
     }
 }
 
-internal sealed class PanelArbol : PanelDibujo
+public sealed class PanelArbol : PanelDibujo
 {
     public Nodo? Raiz { get; set; }
     protected override void OnPaint(PaintEventArgs e)
@@ -64,7 +64,7 @@ internal sealed class PanelArbol : PanelDibujo
     }
 }
 
-internal sealed class PanelGrafo : PanelDibujo
+public sealed class PanelGrafo : PanelDibujo
 {
     private readonly Grafo grafo = Grafo.Ejemplo();
     public string[] Ruta { get; set; } = Array.Empty<string>();

@@ -11,4 +11,12 @@
     <Compile Include="../Solucion/ArbolABB.cs" Link="Modelo/ArbolABB.cs" />
     <Compile Include="../Solucion/Grafo.cs" Link="Modelo/Grafo.cs" />
   </ItemGroup>
+  <ItemGroup>
+    <Compile Update="VentanaPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="VentanaPrincipal.Designer.cs">
+      <DependentUpon>VentanaPrincipal.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
 </Project>

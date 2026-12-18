@@ -1,0 +1,184 @@
+#nullable enable
+namespace Unidad4Windows;
+
+partial class VentanaPrincipal
+{
+    private System.ComponentModel.IContainer? components = null;
+    private TabControl pestanas = null!;
+    private TabPage paginaArbol = null!, paginaGrafo = null!;
+    private TableLayoutPanel tablaArbol = null!, tablaGrafo = null!;
+    private FlowLayoutPanel barraArbol = null!, barraGrafo = null!;
+    private Label etiquetaNumero = null!, etiquetaOrigen = null!, etiquetaDestino = null!;
+    private TextBox numero = null!, salidaArbol = null!, salidaGrafo = null!;
+    private ComboBox origen = null!, destino = null!;
+    private Button insertar = null!, buscar = null!, eliminar = null!, recorridos = null!;
+    private Button ejemplo = null!, vaciar = null!, calcular = null!, matriz = null!;
+    private PanelArbol dibujoArbol = null!;
+    private PanelGrafo dibujoGrafo = null!;
+
+    protected override void Dispose(bool disposing)
+    {
+        if (disposing) components?.Dispose();
+        base.Dispose(disposing);
+    }
+
+    private void InitializeComponent()
+    {
+        components = new System.ComponentModel.Container();
+        pestanas = new TabControl();
+        paginaArbol = new TabPage();
+        paginaGrafo = new TabPage();
+        tablaArbol = new TableLayoutPanel();
+        tablaGrafo = new TableLayoutPanel();
+        barraArbol = new FlowLayoutPanel();
+        barraGrafo = new FlowLayoutPanel();
+        etiquetaNumero = new Label();
+        etiquetaOrigen = new Label();
+        etiquetaDestino = new Label();
+        numero = new TextBox();
+        salidaArbol = new TextBox();
+        salidaGrafo = new TextBox();
+        origen = new ComboBox();
+        destino = new ComboBox();
+        insertar = new Button();
+        buscar = new Button();
+        eliminar = new Button();
+        recorridos = new Button();
+        ejemplo = new Button();
+        vaciar = new Button();
+        calcular = new Button();
+        matriz = new Button();
+        dibujoArbol = new PanelArbol();
+        dibujoGrafo = new PanelGrafo();
+        SuspendLayout();
+        pestanas.SuspendLayout();
+        paginaArbol.SuspendLayout();
+        paginaGrafo.SuspendLayout();
+        tablaArbol.SuspendLayout();
+        tablaGrafo.SuspendLayout();
+        barraArbol.SuspendLayout();
+        barraGrafo.SuspendLayout();
+
+        pestanas.Dock = DockStyle.Fill;
+        pestanas.Name = "pestanas";
+        pestanas.TabPages.Add(paginaArbol);
+        pestanas.TabPages.Add(paginaGrafo);
+        paginaArbol.Text = "Árbol binario de búsqueda";
+        paginaArbol.Name = "paginaArbol";
+        paginaArbol.Controls.Add(tablaArbol);
+        paginaGrafo.Text = "Grafo y Dijkstra";
+        paginaGrafo.Name = "paginaGrafo";
+        paginaGrafo.Controls.Add(tablaGrafo);
+
+        tablaArbol.Dock = DockStyle.Fill;
+        tablaArbol.Name = "tablaArbol";
+        tablaArbol.ColumnCount = 1;
+        tablaArbol.RowCount = 3;
+        tablaArbol.Padding = new Padding(8);
+        tablaArbol.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+        tablaArbol.RowStyles.Add(new RowStyle(SizeType.Percent, 70));
+        tablaArbol.RowStyles.Add(new RowStyle(SizeType.Percent, 30));
+        tablaArbol.Controls.Add(barraArbol, 0, 0);
+        tablaArbol.Controls.Add(dibujoArbol, 0, 1);
+        tablaArbol.Controls.Add(salidaArbol, 0, 2);
+        barraArbol.Dock = DockStyle.Fill;
+        barraArbol.AutoSize = true;
+        barraArbol.Name = "barraArbol";
+        barraArbol.Controls.Add(etiquetaNumero);
+        barraArbol.Controls.Add(numero);
+        barraArbol.Controls.Add(insertar);
+        barraArbol.Controls.Add(buscar);
+        barraArbol.Controls.Add(eliminar);
+        barraArbol.Controls.Add(recorridos);
+        barraArbol.Controls.Add(ejemplo);
+        barraArbol.Controls.Add(vaciar);
+        etiquetaNumero.Text = "Número";
+        etiquetaNumero.AutoSize = true;
+        etiquetaNumero.Margin = new Padding(5, 10, 3, 3);
+        numero.Name = "numero";
+        numero.Width = 100;
+        insertar.Text = "Insertar";
+        insertar.AutoSize = true;
+        buscar.Text = "Buscar";
+        buscar.AutoSize = true;
+        eliminar.Text = "Eliminar";
+        eliminar.AutoSize = true;
+        recorridos.Text = "Recorridos";
+        recorridos.AutoSize = true;
+        ejemplo.Text = "Ejemplo";
+        ejemplo.AutoSize = true;
+        vaciar.Text = "Vaciar";
+        vaciar.AutoSize = true;
+        dibujoArbol.Dock = DockStyle.Fill;
+        dibujoArbol.Name = "dibujoArbol";
+        salidaArbol.Dock = DockStyle.Fill;
+        salidaArbol.Name = "salidaArbol";
+        salidaArbol.Multiline = true;
+        salidaArbol.ReadOnly = true;
+        salidaArbol.ScrollBars = ScrollBars.Vertical;
+        salidaArbol.Font = new Font("Consolas", 10);
+
+        tablaGrafo.Dock = DockStyle.Fill;
+        tablaGrafo.Name = "tablaGrafo";
+        tablaGrafo.ColumnCount = 1;
+        tablaGrafo.RowCount = 3;
+        tablaGrafo.Padding = new Padding(8);
+        tablaGrafo.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+        tablaGrafo.RowStyles.Add(new RowStyle(SizeType.Percent, 70));
+        tablaGrafo.RowStyles.Add(new RowStyle(SizeType.Percent, 30));
+        tablaGrafo.Controls.Add(barraGrafo, 0, 0);
+        tablaGrafo.Controls.Add(dibujoGrafo, 0, 1);
+        tablaGrafo.Controls.Add(salidaGrafo, 0, 2);
+        barraGrafo.Dock = DockStyle.Fill;
+        barraGrafo.AutoSize = true;
+        barraGrafo.Name = "barraGrafo";
+        barraGrafo.Controls.Add(etiquetaOrigen);
+        barraGrafo.Controls.Add(origen);
+        barraGrafo.Controls.Add(etiquetaDestino);
+        barraGrafo.Controls.Add(destino);
+        barraGrafo.Controls.Add(calcular);
+        barraGrafo.Controls.Add(matriz);
+        etiquetaOrigen.Text = "Origen";
+        etiquetaOrigen.AutoSize = true;
+        etiquetaOrigen.Margin = new Padding(5, 10, 3, 3);
+        etiquetaDestino.Text = "Destino";
+        etiquetaDestino.AutoSize = true;
+        etiquetaDestino.Margin = new Padding(5, 10, 3, 3);
+        origen.Name = "origen";
+        origen.DropDownStyle = ComboBoxStyle.DropDownList;
+        origen.Width = 65;
+        destino.Name = "destino";
+        destino.DropDownStyle = ComboBoxStyle.DropDownList;
+        destino.Width = 65;
+        calcular.Text = "Calcular ruta";
+        calcular.AutoSize = true;
+        matriz.Text = "Matriz y listas";
+        matriz.AutoSize = true;
+        dibujoGrafo.Dock = DockStyle.Fill;
+        dibujoGrafo.Name = "dibujoGrafo";
+        salidaGrafo.Dock = DockStyle.Fill;
+        salidaGrafo.Name = "salidaGrafo";
+        salidaGrafo.Multiline = true;
+        salidaGrafo.ReadOnly = true;
+        salidaGrafo.ScrollBars = ScrollBars.Vertical;
+        salidaGrafo.Font = new Font("Consolas", 10);
+
+        AutoScaleMode = AutoScaleMode.Font;
+        ClientSize = new Size(1050, 720);
+        MinimumSize = new Size(800, 560);
+        StartPosition = FormStartPosition.CenterScreen;
+        Text = "Unidad 4 | Árboles y grafos";
+        Name = "VentanaPrincipal";
+        Controls.Add(pestanas);
+        barraGrafo.ResumeLayout(false);
+        barraGrafo.PerformLayout();
+        barraArbol.ResumeLayout(false);
+        barraArbol.PerformLayout();
+        tablaGrafo.ResumeLayout(false);
+        tablaArbol.ResumeLayout(false);
+        paginaGrafo.ResumeLayout(false);
+        paginaArbol.ResumeLayout(false);
+        pestanas.ResumeLayout(false);
+        ResumeLayout(false);
+    }
+}
