@@ -4,7 +4,8 @@ Console.OutputEncoding = Encoding.UTF8;
 if (args.Contains("--pruebas")) { Pruebas.Ejecutar(); return; }
 if (args.Contains("--grafo")) { MostrarGrafo(); return; }
 if (args.Contains("--arbol")) { MostrarArbol(); return; }
-Console.WriteLine("Unidad 4 | Uso: dotnet run -- --arbol | --pruebas | --grafo");
+if (args.Length == 0) { Menu.Ejecutar(); return; }
+Console.WriteLine("Opción desconocida. Uso: dotnet run -- [--arbol | --pruebas | --grafo]");
 
 static void MostrarArbol()
 {

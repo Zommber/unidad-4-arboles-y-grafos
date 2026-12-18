@@ -13,6 +13,14 @@ Prácticas de estructuras no lineales en C# y material de exposición.
 Se requiere el SDK de .NET 8 o compatible. Desde la carpeta `Solucion`:
 
 ```bash
+dotnet run
+```
+
+Se abrirá un menú interactivo para insertar, buscar y eliminar números, mostrar recorridos y calcular rutas entre ciudades. La opción 5 carga el árbol de ejemplo y la opción 7 solicita origen y destino.
+
+También puedes ejecutar las demostraciones directamente
+
+```bash
 dotnet run -- --arbol
 dotnet run -- --pruebas
 dotnet run -- --grafo
