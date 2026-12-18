@@ -1,0 +1,33 @@
+REPORTE DE PRUEBAS — UNIDAD 4
+Método: comprobaciones automáticas con resultados esperados.
+Comando: dotnet run -- --pruebas
+
+OK Árbol vacío
+OK Recorridos vacíos
+OK Insertar 50
+OK Insertar 30
+OK Insertar 70
+OK Insertar 20
+OK Insertar 40
+OK Insertar 60
+OK Insertar 80
+OK Rechazar duplicado
+OK Búsqueda presente y ausente
+OK Preorden inicial
+OK Inorden inicial
+OK Postorden inicial
+OK Eliminar hoja
+OK Eliminar nodo con un hijo
+OK Eliminar raíz con dos hijos
+OK Inorden tras eliminar
+OK Preorden tras eliminar
+OK Postorden tras eliminar
+OK Eliminar ausente
+OK Distancias Dijkstra
+OK Ruta mínima A-E
+OK Matriz simétrica y ausencia
+OK Destino inaccesible
+RESULTADO: 25 pruebas correctas.
+
+Los recorridos se comparan con secuencias completas antes y después de eliminar la raíz.
+Se verifican también las distancias y la ruta de Dijkstra.

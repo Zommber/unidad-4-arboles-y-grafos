@@ -1,0 +1,52 @@
+UNIDAD 4 — GUIONES PARA EXPONER
+================================
+Graba tres videos en el mismo canal de YouTube. En cada uno comparte la pantalla y mantén la cámara web visible en la esquina inferior derecha. Si la cámara tapa contenido, desplaza o reduce la ventana de la presentación. Publica cada video con visibilidad pública y copia su enlace en tu entrega.
+
+VIDEO 1 — TAREA 4.1 — ORGANIZADORES DE ÁRBOLES Y GRAFOS
+-------------------------------------------------------
+Pantalla 1–2. “Hoy voy a explicar cómo se organizan los árboles y los grafos. Son estructuras no lineales porque sus elementos pueden conectarse de varias maneras. Primero veremos los árboles y después las representaciones de grafos.”
+
+Pantalla 3. “En el cuadro sinóptico agrupé los árboles según sus hijos, su forma, el orden y el balance. Un árbol binario tiene como máximo dos hijos por nodo. En un árbol de búsqueda, las claves menores quedan a la izquierda y las mayores a la derecha. Los árboles B y B+ permiten varias claves por nodo y mantienen las hojas al mismo nivel. Un AVL controla la diferencia de alturas de sus subárboles.”
+
+Pantalla 4. “Un árbol lleno tiene cero o dos hijos por nodo. En uno degenerado, cada nodo interno tiene un solo hijo. Los árboles balanceados mantienen una altura pequeña en relación con el número de nodos. En B+ los registros se concentran en las hojas.”
+
+Pantalla 5. “Aquí la raíz es 50. Las hojas son 20, 40, 60 y 80. Un padre y su hijo se conectan mediante una arista. Tomando la raíz en el nivel cero, la altura del árbol es dos aristas y tiene tres niveles.”
+
+Pantalla 6. “Los árboles se usan para organizar información. Por ejemplo, B y B+ son útiles en índices de bases de datos. Los árboles generales representan jerarquías de carpetas y los montículos permiten implementar colas de prioridad.”
+
+Pantalla 7. “Un grafo tiene vértices y conexiones. Los grafos dirigidos tienen arcos con sentido. Los no dirigidos permiten recorrer cada arista en ambos sentidos. Si asignamos un costo a cada conexión, el grafo es ponderado.”
+
+Pantalla 8–9. “La matriz reserva una celda para cada par de vértices y permite consultar una arista en tiempo constante. La lista almacena los vecinos de cada vértice y suele ahorrar espacio en grafos dispersos. El mapa reúne tipos, representaciones y aplicaciones. Por ejemplo, una red de rutas puede representarse con pesos que indiquen costos.”
+
+Cerrar. “La elección de estructura depende de cómo están conectados los datos y de las operaciones que necesitamos realizar.”
+
+VIDEO 2 — TAREA 4.2 — ÁRBOL BINARIO DE BÚSQUEDA
+------------------------------------------------
+Pantalla 10. “Implementé el ABB en C#. Cada objeto Nodo guarda una clave y referencias a sus hijos. Los nodos se crean dinámicamente con new. El recolector de basura de .NET recupera la memoria cuando los objetos dejan de ser accesibles.”
+
+Pantalla 11. “Para insertar comparo la clave desde la raíz y sigo la rama correspondiente. Buscar usa la misma regla. Si elimino una hoja, retiro su referencia. Si tiene un hijo, lo conecto con el padre. Si tiene dos hijos, uso el sucesor inorden. Esta implementación rechaza duplicados.”
+
+Pantalla 12. “En preorden visito raíz, izquierda y derecha. En inorden visito izquierda, raíz y derecha, por eso las claves salen ordenadas. En postorden visito los hijos antes de la raíz. En la pantalla se muestran las secuencias del árbol de ejemplo.”
+
+Mostrar terminal en la carpeta Solucion y ejecutar dotnet run -- --arbol. “Ahora se muestran los recorridos y el resultado de eliminar la raíz.”
+
+Pantalla 13. Ejecutar dotnet run -- --pruebas. “Las 25 comprobaciones terminan correctamente. Se verifica el árbol vacío, la inserción, la búsqueda y los casos de eliminación. También se comparan los tres recorridos antes y después de eliminar. Tras eliminar 50, el inorden es 40, 60, 70 y 80.”
+
+Cerrar. “Las pruebas comparan secuencias completas con resultados esperados. El costo de buscar depende de la altura del árbol, que puede crecer mucho si se insertan claves ordenadas.”
+
+VIDEO 3 — TAREA 4.3 — MODELADO Y DIJKSTRA
+-----------------------------------------
+Pantalla 14. “Modelé cinco ciudades hipotéticas. Cada conexión es de doble sentido y tiene un costo positivo. El objetivo es encontrar la ruta de menor costo desde A hasta E. La línea destacada muestra la ruta obtenida.”
+
+Pantalla 15. “La matriz es simétrica porque las conexiones son de doble sentido. El guion largo indica ausencia de arista. A la derecha aparecen las listas de vecinos y sus pesos. Ambas representan la misma red.”
+
+Pantalla 16. “Dijkstra empieza con distancia cero en A e infinito en las demás ciudades. Después de fijar A, C queda con costo dos y B con cuatro. Al fijar C, B mejora a tres. Al fijar B, D mejora a ocho y E a nueve. Los siguientes pasos mantienen esos valores.”
+
+Mostrar terminal y ejecutar dotnet run -- --grafo. “La salida presenta las listas, la matriz, la traza y la ruta reconstruida.”
+
+Pantalla 17. “La ruta A, C, B, E cuesta dos más uno más seis, igual a nueve. La alternativa A, C, E cuesta doce. Dijkstra encuentra el mínimo porque todos los pesos de esta red son positivos.”
+
+Pantalla 18. “Concluyo que una representación adecuada facilita procesar la red. Las pruebas automáticas comprueban las distancias y la ruta. Este ejemplo usa costos fijos, así que una red con costos variables necesitaría otro modelo.”
+
+NOTA DE GRABACIÓN
+La numeración corresponde a Unidad4_Estructuras_No_Lineales.pptx. Puedes usar el Informe_Grafos_4_3.pptx para ampliar la formulación en el tercer video. Los enlaces públicos se obtienen al publicar desde tu canal.

@@ -1,0 +1,29 @@
+# Unidad 4 — Árboles y grafos
+
+Prácticas de estructuras no lineales en C# y material de exposición.
+
+## Contenido
+
+- `Solucion/` — árbol binario de búsqueda, grafo ponderado y Dijkstra.
+- `Presentaciones/` — organizadores gráficos e informe de grafos en PowerPoint.
+- `Documentacion/` — guiones de exposición y reporte de pruebas.
+
+## Ejecutar
+
+Se requiere el SDK de .NET 8 o compatible. Desde la carpeta `Solucion`:
+
+```bash
+dotnet run -- --arbol
+dotnet run -- --pruebas
+dotnet run -- --grafo
+```
+
+## Resultados
+
+Las 25 comprobaciones automáticas finalizaron correctamente. El ABB crea nodos dinámicamente y rechaza claves duplicadas. Los recorridos se verifican antes y después de eliminar la raíz.
+
+La red hipotética contiene cinco ciudades y ocho aristas no dirigidas. Dijkstra obtiene la ruta A → C → B → E con costo 9. El programa muestra la matriz, las listas de adyacencia y la traza.
+
+## Exposición
+
+Los guiones corresponden a las tareas 4.1, 4.2 y 4.3. Los enlaces de YouTube se incorporarán después de grabar y publicar los videos desde el canal del alumno.
