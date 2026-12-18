@@ -23,11 +23,17 @@ OK Inorden tras eliminar
 OK Preorden tras eliminar
 OK Postorden tras eliminar
 OK Eliminar ausente
+OK Eliminar raíz con hijo derecho
+OK Eliminar último nodo
+OK Preorden árbol sesgado
+OK Postorden árbol sesgado
+OK Sucesor con hijo derecho
 OK Distancias Dijkstra
 OK Ruta mínima A-E
 OK Matriz simétrica y ausencia
 OK Destino inaccesible
-RESULTADO: 25 pruebas correctas.
+OK Distancias desde E
+OK Ruta inversa E-A
+RESULTADO: 32 pruebas correctas.
 
-Los recorridos se comparan con secuencias completas antes y después de eliminar la raíz.
-Se verifican también las distancias y la ruta de Dijkstra.
+Se verifican recorridos, eliminación y rutas de Dijkstra.

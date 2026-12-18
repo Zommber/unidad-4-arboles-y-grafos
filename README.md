@@ -20,10 +20,11 @@ dotnet run -- --grafo
 
 ## Resultados
 
-Las 25 comprobaciones automáticas finalizaron correctamente. El ABB crea nodos dinámicamente y rechaza claves duplicadas. Los recorridos se verifican antes y después de eliminar la raíz.
+Las 32 comprobaciones automáticas finalizaron correctamente. La presentación original recoge las 25 comprobaciones iniciales; se añadieron 7 casos. El ABB crea nodos dinámicamente y rechaza claves duplicadas. Los recorridos se verifican antes y después de eliminar la raíz.
 
 La red hipotética contiene cinco ciudades y ocho aristas no dirigidas. Dijkstra obtiene la ruta A → C → B → E con costo 9. El programa muestra la matriz, las listas de adyacencia y la traza.
 
 ## Exposición
 
 Los guiones corresponden a las tareas 4.1, 4.2 y 4.3. Los enlaces de YouTube se incorporarán después de grabar y publicar los videos desde el canal del alumno.
+

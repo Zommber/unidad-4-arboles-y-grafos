@@ -61,6 +61,19 @@ static class Pruebas
         Verificar(a.Preorden().SequenceEqual(new[] { 60,40,70,80 }), "Preorden tras eliminar");
         Verificar(a.Postorden().SequenceEqual(new[] { 40,80,70,60 }), "Postorden tras eliminar");
         Verificar(!a.Eliminar(999), "Eliminar ausente");
+        var pequeno = new ArbolABB();
+        pequeno.Insertar(10);
+        pequeno.Insertar(15);
+        Verificar(pequeno.Eliminar(10) && pequeno.Raiz?.Valor == 15, "Eliminar raíz con hijo derecho");
+        Verificar(pequeno.Eliminar(15) && pequeno.Raiz is null, "Eliminar último nodo");
+        var sesgado = new ArbolABB();
+        foreach (int x in new[] { 1, 2, 3, 4 }) sesgado.Insertar(x);
+        Verificar(sesgado.Preorden().SequenceEqual(new[] { 1, 2, 3, 4 }), "Preorden árbol sesgado");
+        Verificar(sesgado.Postorden().SequenceEqual(new[] { 4, 3, 2, 1 }), "Postorden árbol sesgado");
+        var sucesor = new ArbolABB();
+        foreach (int x in new[] { 50, 20, 80, 60, 70 }) sucesor.Insertar(x);
+        Verificar(sucesor.Eliminar(50) && sucesor.Inorden().SequenceEqual(new[] { 20, 60, 70, 80 }),
+            "Sucesor con hijo derecho");
         var g = Grafo.Ejemplo();
         var (d, prev, _) = g.Dijkstra(0);
         Verificar(d.SequenceEqual(new[] { 0,3,2,8,9 }), "Distancias Dijkstra");
@@ -70,6 +83,10 @@ static class Pruebas
         var aislado = new Grafo(new[] { "X","Y" });
         var (di, pi, _) = aislado.Dijkstra(0);
         Verificar(di[1] == int.MaxValue && Grafo.Camino(aislado.Ciudades,pi,di,1).Length == 0, "Destino inaccesible");
+        var (desdeE, anterioresE, _) = g.Dijkstra(4);
+        Verificar(desdeE.SequenceEqual(new[] { 9, 6, 7, 2, 0 }), "Distancias desde E");
+        Verificar(Grafo.Camino(g.Ciudades, anterioresE, desdeE, 0).SequenceEqual(new[] { "E", "B", "C", "A" }),
+            "Ruta inversa E-A");
         Console.WriteLine($"RESULTADO: {total} pruebas correctas.");
     }
 }
