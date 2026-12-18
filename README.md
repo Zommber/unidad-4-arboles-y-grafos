@@ -5,10 +5,23 @@ Prácticas de estructuras no lineales en C# y material de exposición.
 ## Contenido
 
 - `Solucion/` — árbol binario de búsqueda, grafo ponderado y Dijkstra.
+- `WindowsForms/` — aplicación de escritorio con interfaz gráfica.
 - `Presentaciones/` — organizadores gráficos e informe de grafos en PowerPoint.
 - `Documentacion/` — guiones de exposición y reporte de pruebas.
 
 ## Ejecutar
+
+### Windows Forms
+
+En Windows, abre `Unidad4.sln` con Visual Studio y selecciona `WindowsForms` como proyecto de inicio. También puedes ejecutar desde la raíz del repositorio
+
+```bash
+dotnet run --project WindowsForms
+```
+
+La ventana incluye una pestaña para insertar, buscar y eliminar nodos con el árbol dibujado, y otra para seleccionar ciudades, calcular rutas y ver la traza de Dijkstra. Requiere el SDK de .NET 8 y Windows Desktop Runtime 8.
+
+### Consola
 
 Se requiere el SDK de .NET 8 o compatible. Desde la carpeta `Solucion`:
 
